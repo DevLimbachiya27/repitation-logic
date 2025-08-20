@@ -1,4 +1,4 @@
-var password = "dec@2712";
+var password = "dev@2712";
 var amt = 0, count = 0, maxPrice = 0, minPrice = 0;
 var subtotal = 0, tax = 0, grandTotal = 0;
 var discount = 0, payable = 0;
@@ -110,3 +110,4 @@ do {
 
 console.log("Exit");
 console.log("Thank You, Visit Again.");
+
